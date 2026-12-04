@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-IS-CAT-01F |
 | **Title** | Information System Function Entity Documentation and Evidence Scaffold |
-| **Status** | Proposed |
+| **Status** | Approved and merged (PR #16, merge commit `296c3b75aa38c122dd4fbb7f2ca47c4e30d804cf`, 2026-12-04) |
 | **Type** | Entity documentation architecture, evidence model, specification scaffold and migration tooling |
 | **Repository** | `technehub-labs/dea-catalog-information-system-functions` (legacy URL: `technehub-labs/dea-catalog-system-functions` until org-admin transfer) |
 | **Parent** | CR-IS-CAT-01 |
@@ -530,3 +530,8 @@ CR-IS-CAT-01F is complete when:
 ---
 
 End of CR-IS-CAT-01F.
+
+
+## 12. Approval and implementation record
+
+CR-IS-CAT-01F was approved and merged through PR #16 on 2026-12-04 (merge commit `296c3b75aa38c122dd4fbb7f2ca47c4e30d804cf`). The normative requirements in this CR are being implemented separately. The implementation PR supplies schemas, templates, a dry-run-first single-entity generator, structural validation, tests and CI. It does not authorise bulk adoption across the catalogue.
