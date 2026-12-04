@@ -231,31 +231,8 @@ jobs:
           sys.exit(0 if ok else 1)
           EOF
 
-      - name: "Step 10: Documentation completeness (rule 12 from 01B)"
-        run: |
-          python3 - <<'EOF'
-          import glob, sys
-          required_sections = [
-            '## 1. Identity', '## 2. Definition', '## 3. Purpose and Responsibility',
-            '## 4. Functional Scope', '## 5. Behavioural Specification',
-            '## 6. Inputs', '## 7. Outputs', '## 8. Data and Event Interaction',
-            '## 9. Composition and Dependencies', '## 10. Execution Characteristics',
-            '## 11. Business Alignment', '## 12. Executing Components',
-            '## 13. Non-Functional Characteristics', '## 14. Security and Governance',
-            '## 15. Measurement and Observability', '## 16. Examples and Use Cases',
-            '## 17. Limitations and Assumptions', '## 18. References',
-            '## 19. Change History'
-          ]
-          ok = True
-          for f in glob.glob('entities/v1-alpha/domains/*/functions/*/README.md'):
-            with open(f) as fp:
-              content = fp.read()
-            for section in required_sections:
-              if section not in content:
-                print(f'FAIL: {f} missing {section}')
-                ok = False
-          sys.exit(0 if ok else 1)
-          EOF
+      - name: "Step 10: README conformance, canonical identity and decomposition (CR-IS-CAT-01E)"
+        run: python3 scripts/validate_readme_conformance.py
 
       - name: "Step 11: Duplicate detection (rule 3)"
         run: |

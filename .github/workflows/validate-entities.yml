@@ -142,49 +142,5 @@ jobs:
           print('OK: all decomposition levels are valid')
           EOF
 
-      - name: Validate README has all 19 sections (rule 12)
-        run: |
-          python3 - <<'EOF'
-          import sys, glob, re
-          required_sections = [
-            '# 1. Identity', '## 2. Definition', '## 3. Purpose and Responsibility',
-            '## 4. Functional Scope', '## 5. Behavioural Specification',
-            '## 6. Inputs', '## 7. Outputs', '## 8. Data and Event Interaction',
-            '## 9. Composition and Dependencies', '## 10. Execution Characteristics',
-            '## 11. Business Alignment', '## 12. Executing Components',
-            '## 13. Non-Functional Characteristics', '## 14. Security and Governance',
-            '## 15. Measurement and Observability', '## 16. Examples and Use Cases',
-            '## 17. Limitations and Assumptions', '## 18. References',
-            '## 19. Change History'
-          ]
-          for f in glob.glob('entities/v1-alpha/domains/*/functions/*/README.md'):
-            with open(f) as fp:
-              content = fp.read()
-            for section in required_sections:
-              if section not in content:
-                print(f'FAIL (rule 12): {f} is missing section {section}')
-                sys.exit(1)
-            print(f'OK: {f} has all 19 sections')
-          EOF
-
-      - name: Validate README and function.yaml identity agreement (rule 11)
-        run: |
-          python3 - <<'EOF'
-          import yaml, sys, glob
-          for f in glob.glob('entities/v1-alpha/domains/*/functions/*/function.yaml'):
-            yaml_path = f
-            md_path = f.replace('function.yaml', 'README.md')
-            with open(yaml_path) as fp:
-              d = yaml.safe_load(fp)
-            with open(md_path) as fp:
-              md = fp.read()
-            # The README's identity section MUST contain the canonical id
-            if f'- Canonical ID: `{d["id"]}`' not in md:
-              print(f'FAIL (rule 11): {md_path} identity section does not match canonical id {d["id"]}')
-              sys.exit(1)
-            # The README's identity section MUST contain the decomposition level
-            if f'- Decomposition Level: {d["decomposition_level"]}' not in md:
-              print(f'FAIL (rule 11): {md_path} identity section does not match decomposition level {d["decomposition_level"]}')
-              sys.exit(1)
-            print(f'OK: {md_path} identity matches {yaml_path}')
-          EOF
+      - name: Validate README conformance, canonical identity and decomposition (CR-IS-CAT-01E)
+        run: python3 scripts/validate_readme_conformance.py
