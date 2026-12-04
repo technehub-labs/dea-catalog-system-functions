@@ -1,3 +1,21 @@
 register_version: "1.0"
 function_id: "dea:information-system-function-inference-execution"
-references: []
+references:
+  - reference_id: INPUT_01
+    kind: interface
+    target: "function.yaml: inputs.inference-input"
+    basis: canonical-record
+    status: verified
+    notes: "Canonical input declaration only; no transport schema or protocol binding is specified."
+  - reference_id: OUTPUT_01
+    kind: interface
+    target: "function.yaml: outputs.prediction"
+    basis: canonical-record
+    status: verified
+    notes: "Canonical output declaration only; no wire format or error schema is specified."
+  - reference_id: INPUT_02
+    kind: interface
+    target: "function.yaml: inputs.model-reference"
+    basis: canonical-record
+    status: verified
+    notes: "Model identifier and version reference; no registry API contract is specified."

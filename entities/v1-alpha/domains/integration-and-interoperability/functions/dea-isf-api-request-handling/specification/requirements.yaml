@@ -1,4 +1,4 @@
 register_version: "1.0"
 function_id: "dea:information-system-function-api-request-handling"
-assessment_status: not-assessed
+assessment_status: assessed
 requirements: []

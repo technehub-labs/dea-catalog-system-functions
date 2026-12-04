@@ -1,2 +1,3 @@
 # Diagrams
-Add only supported diagrams; label their source and whether verified or illustrative.
+
+No topology diagram is included because the canonical record does not define deployment or network topology. Add diagrams only when their source, scope and status can be stated.

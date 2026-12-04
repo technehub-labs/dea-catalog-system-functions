@@ -1,3 +1,15 @@
 register_version: "1.0"
 function_id: "dea:information-system-function-api-request-handling"
-references: []
+references:
+  - reference_id: INPUT_01
+    kind: interface
+    target: "function.yaml: inputs.api-request"
+    basis: canonical-record
+    status: verified
+    notes: "Canonical input declaration only; no transport schema or protocol binding is specified."
+  - reference_id: OUTPUT_01
+    kind: interface
+    target: "function.yaml: outputs.api-response"
+    basis: canonical-record
+    status: verified
+    notes: "Canonical output declaration only; no wire format or error schema is specified."
