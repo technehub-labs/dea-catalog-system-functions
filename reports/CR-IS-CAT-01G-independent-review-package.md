@@ -1,10 +1,11 @@
 # CR-IS-CAT-01G Independent Review Package
 
-**Review status:** Prepared; reviewer not yet nominated  
+**Review status:** Domain-owner reviewer nominated; review not started  
+**Domain-owner reviewer:** Information System Function domain owner, represented by Emmanuel A. Otchere  
 **Independent reviewer:** Unassigned  
 **Review date:** Not started  
 **Scope:** Three-entity Information System Function documentation pilot  
-**Baseline:** Main branch at the review-package preparation commit; confirm the exact PR base and entity file revisions before review.
+**Package baseline:** PR #22 merged at `e2e33f99ba2a9b98bda4d674eb758817316e03aa`; confirm the exact entity file revisions reviewed before recording outcomes.
 
 ## 1. Purpose and decision requested
 
@@ -21,19 +22,32 @@ The reviewer is asked to:
 
 This is a documentation and catalogue-semantics review. It is not an attestation that any deployed system, supplier product, runtime, interface or operational outcome conforms to the catalogue.
 
-## 2. Independence and reviewer suitability
+## 2. Reviewer roles, independence and suitability
 
-The reviewer should be a domain owner or senior enterprise/information-systems architect with relevant ISF semantics and catalogue governance experience, and should not have authored the pilot documentation or its implementation.
+CR-01G requires both authoritative domain judgement and independent assurance. These are separate responsibilities and must not be conflated.
 
-Before starting, the reviewer should record:
+### 2.1 Domain-owner reviewer (nominated)
+
+The Information System Function domain owner, represented by **Emmanuel A. Otchere**, is nominated to perform the domain-owner review. This role is responsible for authoritative ISF semantic interpretation and for proposing or confirming dispositions to the three semantic reconciliation questions in Section 5. The domain-owner review should also assess the usefulness and accuracy of the catalogue documentation for its intended audiences.
+
+### 2.2 Independent assurance reviewer (unassigned)
+
+A separate reviewer remains required for independent assurance. The GitHub record for PR #19 identifies Emmanuel A. Otchere as author and committer of both pilot implementation commits (`13b8c4fb2e7bd2cfa6fa36743c16868ab8457959` and `f4340750ffa489a4ee7590fee2b37e87cff67a01`). On that recorded authorship basis, the nominated domain owner cannot also be represented as the independent reviewer under this package's independence rule.
+
+The independent reviewer should be a senior enterprise/information-systems architect or suitably experienced ISF domain practitioner who did not author or materially edit the pilot documentation or implementation and who can assess the review record objectively.
+
+### 2.3 Declarations and recordkeeping
+
+Before either review begins, record:
 
 - Name and organisational role.
+- Review capacity: domain-owner review or independent assurance review.
 - Relevant domain expertise.
-- Whether they authored or materially edited any pilot artefact.
-- Any other relationship that could impair independent judgement.
-- A declaration that the review is independent, or a statement of limitations if it is not.
+- Whether the reviewer authored or materially edited any pilot artefact.
+- Any other relationship that could impair judgement.
+- A declaration of independence where applicable, or an explicit statement that the review is authoritative domain-owner review but not independent assurance.
 
-If the nominated reviewer cannot meet the independence requirement, nominate another reviewer or record the review as advisory rather than independent. Do not change repository review status on the basis of an advisory or self-review.
+The domain-owner review may establish semantic dispositions, but it must not be labelled independent. The independent reviewer must verify the review record, the evidence and the resulting corrections. Do not change repository review status on the basis of an advisory, self-review or domain-owner review alone.
 
 ## 3. Review boundaries and authority
 
@@ -221,25 +235,30 @@ These are review recommendations, not new manifest enum values. Repository manif
 
 ## 10. Recording the review
 
-After the review is actually completed:
+After the reviews are actually completed:
 
-1. Preserve the reviewer identity, role, independence declaration, date and exact reviewed commit.
-2. Record findings and dispositions in the relevant entity review histories.
-3. Update each manifest only to the state supported by the review and the applicable schema.
-4. Keep unresolved semantic questions visible with owners and actions.
-5. Make any required documentation corrections in a separate, reviewable change.
-6. Run the relevant documentation-scaffold and repository validation workflows; report actual workflow run results.
-7. Update the CR-01G evaluation and closure status only after the exit criteria are met.
+1. Record the domain-owner reviewer's identity, role, date, exact reviewed commit and explicit non-independent capacity.
+2. Record the independent reviewer's identity, role, independence declaration, date and exact reviewed commit separately.
+3. Record findings and dispositions in the relevant entity review histories without conflating the two capacities.
+4. Update each manifest only to the state supported by the actual review activity and the applicable schema.
+5. Keep unresolved semantic questions visible with owners and actions.
+6. Make any required documentation corrections in a separate, reviewable change.
+7. Have the independent reviewer verify material corrections and the recorded domain-owner dispositions.
+8. Run the relevant documentation-scaffold and repository validation workflows; report actual workflow run results.
+9. Update the CR-01G evaluation and closure status only after the CR's exit criteria and independent assurance gate are met.
 
 No review-history entry, reviewer identity, review date or reviewed status is to be added merely because this package has been prepared.
 
 ## 11. Current state
 
-- Independent reviewer: **Unassigned**
-- Review: **Not started**
+- Domain-owner reviewer: **Nominated: Information System Function domain owner, represented by Emmanuel A. Otchere**
+- Domain-owner review: **Not started**
+- Independent assurance reviewer: **Unassigned; still required**
+- Independent assurance review: **Not started**
 - Semantic questions: **Open**
 - Evidence URI pinning: **Recommended follow-up; verification pending**
-- CR-01G: **Implementation complete; closure pending independent review**
+- PR #22 review package: **Merged** at `e2e33f99ba2a9b98bda4d674eb758817316e03aa`
+- CR-01G: **Implementation complete; closure pending domain-owner review and independent assurance**
 - CR-01H: **Proposed; Stage 1 not authorised**
 
-Preparation of this package does not constitute independent review, semantic approval, CR-01G closure or approval to begin CR-01H adoption.
+The domain-owner nomination does not constitute a completed review, an independent review, semantic approval, CR-01G closure or approval to begin CR-01H adoption.
