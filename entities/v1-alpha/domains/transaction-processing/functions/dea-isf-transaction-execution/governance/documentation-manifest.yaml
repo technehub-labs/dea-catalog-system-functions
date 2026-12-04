@@ -1,0 +1,12 @@
+manifest_version: "1.0"
+function_id: "dea:information-system-function-transaction-execution"
+function_version: "1.0.0"
+documentation_standard: CR-IS-CAT-01E
+scaffold_standard: CR-IS-CAT-01F
+groups:
+  evidence: {state: complete, applicability: applicable, reason: "Canonical-record claims are registered with explicit scope and limitations.", artefacts: [{path: evidence/evidence-register.yaml, state: present}]}
+  specification: {state: partial, applicability: applicable, reason: "Canonical contract is documented. No reusable buyer-neutral requirement or implementation acceptance threshold is approved.", artefacts: [{path: specification/requirements.yaml, state: present}]}
+  architecture: {state: partial, applicability: applicable, reason: "Declared input, output and component references are recorded; implementation topology remains unassessed.", artefacts: [{path: architecture/interfaces.yaml, state: present}, {path: architecture/dependencies.yaml, state: present}]}
+  examples: {state: partial, applicability: applicable, reason: "An illustrative scenario is provided; it is not a normative execution specification.", artefacts: [{path: examples/business-scenarios.md, state: present}]}
+  governance: {state: pending, applicability: applicable, reason: "Pilot artefacts await independent review."}
+review: {status: not-reviewed, reviewed_on: null, reviewer: null}
