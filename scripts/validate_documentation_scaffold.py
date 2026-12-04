@@ -14,7 +14,7 @@ def main():
     schemas={name:json.loads((SCHEMA_DIR/name).read_text(encoding="utf-8")) for name in names}
     errors=[]; adopted=0
     for manifest_path in (ROOT/"entities").glob("v*/domains/*/functions/*/governance/documentation-manifest.yaml"):
-        adopted+=1; entity=manifest_path.parents[2]; record_path=entity/"function.yaml"
+        adopted+=1; entity=manifest_path.parents[1]; record_path=entity/"function.yaml"
         if not record_path.is_file(): errors.append(f"{manifest_path}: function.yaml missing"); continue
         record=yaml.safe_load(record_path.read_text(encoding="utf-8"))
         manifest=yaml.safe_load(manifest_path.read_text(encoding="utf-8"))

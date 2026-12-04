@@ -9,7 +9,7 @@ ROOT=Path(__file__).resolve().parents[1]
 SCRIPT=ROOT/"scripts/generate_documentation_scaffold.py"
 class GeneratorTests(unittest.TestCase):
     def setUp(self):
-        self.tmp=tempfile.TemporaryDirectory()
+        self.tmp=tempfile.TemporaryDirectory(dir=ROOT/"entities")
         self.target=Path(self.tmp.name)/"entities/v1-alpha/domains/demo/functions/example"
         self.target.mkdir(parents=True)
         (self.target/"function.yaml").write_text('id: dea:information-system-function-example\nname: Example Function\nversion: "1.2.0"\n',encoding="utf-8")
