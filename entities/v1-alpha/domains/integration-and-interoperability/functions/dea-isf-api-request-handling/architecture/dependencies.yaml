@@ -1,9 +1,0 @@
-register_version: "1.0"
-function_id: "dea:information-system-function-api-request-handling"
-references:
-  - reference_id: COMPONENT_01
-    kind: dependency
-    target: "dea:information-system-component-api-gateway"
-    basis: canonical-record
-    status: verified
-    notes: "Declared in function.yaml executing_components. This does not establish deployment topology or runtime dependency direction."

@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-IS-CAT-01G |
 | **Title** | Information System Function Documentation Pilot |
-| **Status** | Proposed |
+| **Status** | Implementation complete; closure pending independent review |
 | **Type** | Controlled documentation enrichment and evidence validation |
 | **Repository** | `technehub-labs/dea-catalog-system-functions` (legacy repository name pending org-admin transfer) |
 | **Parent** | CR-IS-CAT-01 |
@@ -242,7 +242,13 @@ The pilot is complete only when:
 
 Any proposed change to canonical function semantics, identifiers, taxonomy, decomposition or relationships MUST be raised as a separate change request with its own evidence and review.
 
-## 11. References
+## 11. Implementation and evaluation status
+
+The pilot implementation was merged through PR #19 at commit \`4c7eead2b1345296aa56b6b20621777d8b398fed\`. The README conformance compatibility correction was merged through PR #20 at commit \`b3f7bed900b286fc2da331986e93f974dbe90b96\`.
+
+The pilot evaluation is recorded in \`reports/CR-IS-CAT-01G-pilot-evaluation-2026-12-04.md\`. The evaluation finds implementation and structural validation successful, with closure conditional on independent review of all three entity documentation sets, recorded review-history entries, manifest updates and disposition of the three semantic reconciliation questions. CR-01G is not marked closed until those conditions are satisfied.
+
+## 12. References
 
 - CR-IS-CAT-01E: Information System Function Catalogue Documentation and Navigation Standard.
 - CR-IS-CAT-01F: Information System Function Entity Documentation and Evidence Scaffold.
