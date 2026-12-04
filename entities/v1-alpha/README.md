@@ -1,32 +1,25 @@
 # Entities (v1-alpha) :  Information System Function
 
-This directory holds the v1-alpha catalogue entries for `dea:InformationSystemFunction`. Entries are JSON files that validate against `schemas/entities/information-system-function.json`.
+This directory holds the v1-alpha catalogue entries for `dea:InformationSystemFunction`. Each function record is a `function.yaml` that validates against `schemas/entities/information-system-function.v2.json`, accompanied by a 19-section `README.md`.
 
 > **CR-IS-CAT-01 (2026-10-16)**: The catalog is the rename target of `dea-catalog-system-functions`. Existing SF scaffold entries are preserved under the legacy identity. New entries use the canonical `dea:InformationSystemFunction` (class alias `ISF`).
 
 ## Structure
 
-Each entry is a single JSON file with a stable id of the form `dea:information-system-function-<slug>`:
+Records are organised by functional domain, one directory per domain (ISF-01..ISF-15):
 
 ```
 entities/v1-alpha/
-  dea:information-system-function-example.json
+  index.yaml                                  # catalog index (authoritative listing)
+  domains/<domain-slug>/
+    index.yaml                                # per-domain index (parent/children links)
+    functions/<function-slug>/
+      function.yaml                           # machine-readable record (v2 schema)
+      README.md                               # 19-section normative documentation
 ```
 
-## Example
-
-```json
-{
-  "id": "dea:information-system-function-example",
-  "type": "InformationSystemFunction",
-  "name": "Example Information System Function",
-  "description": "A scaffold record demonstrating the v1-alpha schema.",
-  "version": "1.0.0",
-  "lifecycle_status": "planned",
-  "tags": ["scaffold", "v1-alpha"]
-}
-```
+Canonical ids follow `dea:information-system-function-<semantic-name>`.
 
 ## Population
 
-Content population is planned for a subsequent phase. The schema and the directory structure are in place; entries are added per the governance process documented in [CONTRIBUTING.md](../../CONTRIBUTING.md).
+The catalogue is populated: 644 function records across all 15 functional domains, per CR-IS-CAT-01C (P1-P4 tranches; latest CR-IS-CAT-01C-P4, 2026-11-10, vendor-neutral corroborated population). See [index.yaml](index.yaml) for per-domain counts. Entries are added and maintained per the governance process documented in [CONTRIBUTING.md](../../CONTRIBUTING.md).
