@@ -4,7 +4,7 @@
 |---|---|
 | **CR** | CR-IS-CAT-01E |
 | **Title** | Information System Function Catalogue Documentation and Navigation Standard |
-| **Status** | Proposed |
+| **Status** | Approved and merged (PR #15, merge commit `95098897d1317e57618e38c1c0e5520e326f1be6`, 2026-12-04) |
 | **Type** | Documentation architecture, information architecture and catalogue usability |
 | **Repository** | `technehub-labs/dea-catalog-information-system-functions` (legacy URL: `technehub-labs/dea-catalog-system-functions` until org-admin transfer) |
 | **Parent** | CR-IS-CAT-01 |
