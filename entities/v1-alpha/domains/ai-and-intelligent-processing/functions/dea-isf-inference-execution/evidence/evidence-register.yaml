@@ -1,0 +1,41 @@
+register_version: "1.0"
+function_id: "dea:information-system-function-inference-execution"
+claims:
+  - claim_id: INFERENCE_EXECUTION_C01
+    statement: "The atomic function that evaluates a model against input features and produces a prediction or a decision with confidence."
+    record_field_or_section: "function.yaml: description"
+    claim_type: canonical-definition
+    evidence_ids: [INFERENCE_EXECUTION_E01]
+    assessment: supported
+    rationale: "Direct transcription from the canonical function record."
+  - claim_id: INFERENCE_EXECUTION_C02
+    statement: "The canonical record declares Inference input and Model reference as input and Prediction as output."
+    record_field_or_section: "function.yaml: inputs, outputs"
+    claim_type: canonical-contract
+    evidence_ids: [INFERENCE_EXECUTION_E01]
+    assessment: supported
+    rationale: "Direct transcription from the canonical input and output declarations."
+  - claim_id: INFERENCE_EXECUTION_C03
+    statement: "The canonical record declares synchronous API-call execution, real-time processing and the listed executing component references."
+    record_field_or_section: "function.yaml: execution_characteristics, executing_components"
+    claim_type: canonical-characteristics
+    evidence_ids: [INFERENCE_EXECUTION_E01]
+    assessment: supported
+    rationale: "Direct transcription from canonical fields; deployed behaviour has not been independently verified."
+evidence:
+  - evidence_id: INFERENCE_EXECUTION_E01
+    title: "Canonical Information System Function record: Inference Execution"
+    source_type: canonical-repository-record
+    source_organisation: "technehub-labs"
+    source_uri: "https://github.com/technehub-labs/dea-catalog-system-functions/blob/main/entities/v1-alpha/domains/ai-and-intelligent-processing/functions/dea-isf-inference-execution/function.yaml"
+    source_location: "function.yaml: id, name, description, inputs, outputs, execution_characteristics, business_alignment, executing_components, non_functional_characteristics"
+    published_date: null
+    source_version: "1.0.0"
+    retrieved_on: "2026-12-04"
+    supports_claims: [INFERENCE_EXECUTION_C01, INFERENCE_EXECUTION_C02, INFERENCE_EXECUTION_C03]
+    assessment: supported
+    confidence: null
+    confidence_method: null
+    limitations: "Authoritative for catalogue declarations only. It does not independently evidence deployed behaviour, implementation conformance, service levels or supplier performance."
+    independence_group: "catalogue-canonical-record"
+    reviewer: null
