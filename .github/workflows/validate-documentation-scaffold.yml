@@ -33,4 +33,4 @@ jobs:
           python3 scripts/generate_documentation_scaffold.py --target entities/v1-alpha/domains/transaction-processing/functions/dea-isf-transaction-execution
           python3 scripts/generate_documentation_scaffold.py --target entities/v1-alpha/domains/integration-and-interoperability/functions/dea-isf-api-request-handling
           python3 scripts/generate_documentation_scaffold.py --target entities/v1-alpha/domains/ai-and-intelligent-processing/functions/dea-isf-inference-execution
-      - run: python3 -m unittest discover -s tests -p 'test_documentation_scaffold*.py'
+      - run: python3 -m unittest discover -s tests -p 'test_*.py'
