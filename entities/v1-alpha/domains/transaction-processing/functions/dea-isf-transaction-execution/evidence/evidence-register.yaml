@@ -1,0 +1,4 @@
+register_version: "1.0"
+function_id: "dea:information-system-function-transaction-execution"
+claims: []
+evidence: []

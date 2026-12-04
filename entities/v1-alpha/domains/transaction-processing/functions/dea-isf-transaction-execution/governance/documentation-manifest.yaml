@@ -1,0 +1,12 @@
+manifest_version: "1.0"
+function_id: "dea:information-system-function-transaction-execution"
+function_version: "1.0.0"
+documentation_standard: CR-IS-CAT-01E
+scaffold_standard: CR-IS-CAT-01F
+groups:
+  evidence: {state: pending, applicability: applicable, reason: "Evidence assessment pending."}
+  specification: {state: not-assessed, applicability: applicable, reason: "Requirement assessment pending."}
+  architecture: {state: not-assessed, applicability: not-assessed, reason: "Applicability not assessed."}
+  examples: {state: not-assessed, applicability: not-assessed, reason: "Applicability not assessed."}
+  governance: {state: pending, applicability: applicable, reason: "Scaffold governance initialised."}
+review: {status: not-reviewed, reviewed_on: null, reviewer: null}
