@@ -6,7 +6,9 @@ on:
       - 'schemas/documentation/**'
       - 'templates/documentation/**'
       - 'scripts/*documentation_scaffold.py'
+      - 'scripts/validate_readme_conformance.py'
       - 'tests/test_documentation_scaffold*.py'
+      - 'tests/test_readme_conformance.py'
       - 'requirements-docs.txt'
       - '.github/workflows/validate-documentation-scaffold.yml'
   push:
@@ -16,7 +18,9 @@ on:
       - 'schemas/documentation/**'
       - 'templates/documentation/**'
       - 'scripts/*documentation_scaffold.py'
+      - 'scripts/validate_readme_conformance.py'
       - 'tests/test_documentation_scaffold*.py'
+      - 'tests/test_readme_conformance.py'
       - 'requirements-docs.txt'
 jobs:
   validate:
