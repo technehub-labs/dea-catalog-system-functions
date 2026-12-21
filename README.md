@@ -10,6 +10,7 @@ An Information System Function (ISF) is a defined unit of functional behaviour p
 | **Class alias** | `ISF` |
 | **OpenDEAM allocation identifier** | `dea:entity-information-system-function` |
 | **Architecture placement** | **L5 — Systems**, building block `L5-systems` |
+| **Metamodel entity lifecycle** | `planned` |
 | **Metamodel schema version** | `1.0.0` |
 | **OpenDEAM allocation source** | `v0.7.0` |
 | **Legacy identity** | `dea:entity-system-function` / `SF` — retained for identity continuity; new records use ISF |
@@ -217,7 +218,7 @@ See [Decomposition and Documentation Guide](./docs/decomposition-guide.md).
 
 ## 5. Catalogue population and current state
 
-At the current main-branch baseline, the catalogue contains:
+At the main-branch baseline verified on **2026-12-06**, the catalogue contains:
 
 | Inventory | Current count | Interpretation |
 |---|---:|---|
@@ -428,7 +429,7 @@ Function records use the lifecycle values `proposed`, `planned`, `active`, `depr
 
 ### Change requests and contribution
 
-Changes to taxonomy, decomposition, function population, relationships, documentation standards and supporting tooling are governed through the change-request process. The repository's [change-request index](./change-requests/README.md), [CHANGELOG](./CHANGELOG.md) and [contribution guidance](./CONTRIBUTING.md) provide the relevant history and working conventions.
+Changes to taxonomy, decomposition, function population, relationships, documentation standards and supporting tooling are governed through the change-request process. The [change-request index](./change-requests/README.md) and [CHANGELOG](./CHANGELOG.md) provide the governing history and change context. Contribution requirements are recorded in the applicable change request and repository workflows.
 
 ### Automated validation
 
