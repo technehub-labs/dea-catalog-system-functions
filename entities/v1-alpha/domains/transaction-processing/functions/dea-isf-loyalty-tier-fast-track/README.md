@@ -7,7 +7,7 @@
 - Lifecycle: planned
 - Functional domain: ISF-03 Transaction Processing (`isf:domain:transaction-processing`)
 - Category: ISF-03 Transaction Processing (the current taxonomy has no separate category value for this record)
-- Decomposition level: F4
+- Decomposition Level: F4
 - Parent function: None declared; this is an F4 leaf.
 
 ## 2. Executive Introduction
