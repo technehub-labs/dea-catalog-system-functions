@@ -1,0 +1,28 @@
+id: dea:information-system-function-loyalty-analytics-churn-scoring
+type: InformationSystemFunction
+name: "Loyalty Member Churn Scoring"
+description: |
+  Calculates a member-level assessment of churn risk from defined loyalty-member behavioural and temporal features. It is bounded to the loyalty-member retention context and does not represent generic customer-health scoring, predictive lead scoring, or model-serving infrastructure.
+version: "1.0.0"
+lifecycle_status: planned
+functional_domain: isf:domain:analytics-and-decision-support
+category: isf:domain:analytics-and-decision-support
+decomposition_level: F4
+governance:
+  functional_owner: "Catalogue owner (disposition recorded in CR-IS-CAT-01C-P6)"
+  steward: "Not yet assigned"
+  approval_status: approved
+  source_and_evidence: |
+    Admission and semantic definition are based on the Agentic-Operation Loyalty Management Agent worked example and the owner disposition recorded in CR-IS-CAT-01C-P6 (2026-12-23). This source supports the bounded functional intent only. It does not establish implementation, operational use, detailed policy rules, authoritative data contracts, interfaces, measures, business alignment, or executing components. Independent domain review remains outstanding.
+  review_date: "2026-12-23"
+references:
+  - technehub-labs/dea-catalog-system-functions/change-requests/CR-IS-CAT-01C-P6-agentic-loyalty-function-admission.md
+metadata:
+  created_by: "Catalogue owner disposition"
+  created_date: "2026-12-23"
+  last_modified: "2026-12-23"
+  cr: CR-IS-CAT-01C-P6
+  notes: |
+    Approved F4 admission. No parent, child, business alignment, executing component,
+    input/output contract, interface, event, metric, or relationship is asserted
+    without additional evidence.

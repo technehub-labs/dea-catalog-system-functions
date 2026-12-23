@@ -1,8 +1,18 @@
 domain: isf:domain:analytics-and-decision-support
 code: ISF-08
-cr: CR-IS-CAT-01C-P2
-version: '1.0'
+cr: CR-IS-CAT-01C-P6
+version: '1.1'
 functions:
+- id: dea:information-system-function-loyalty-analytics-churn-scoring
+  decomposition_level: F4
+  lifecycle_status: planned
+  parent: null
+  children: []
+- id: dea:information-system-function-loyalty-campaign-winback-offer-selection
+  decomposition_level: F4
+  lifecycle_status: planned
+  parent: null
+  children: []
 - id: dea:information-system-function-analytics-and-decision-support
   decomposition_level: F2
   lifecycle_status: planned
@@ -21,7 +31,11 @@ functions:
   parent: dea:information-system-function-analytics-and-decision-support
   children: []
 change_history:
+- version: '1.1'
+  date: '2026-12-23'
+  cr: CR-IS-CAT-01C-P6
+  note: 'Two approved F4 loyalty functions admitted. Total 5 functions in ISF-08.'
 - version: '1.0'
   date: '2026-10-19'
   cr: CR-IS-CAT-01C-P2
-  note: P2 population. 3 functions in Analytics and Decision Support domain.
+  note: P2 population. 3 functions in ISF-08.

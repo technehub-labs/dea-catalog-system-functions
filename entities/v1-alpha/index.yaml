@@ -1,7 +1,7 @@
 catalog: dea-catalog-information-system-functions
-version: '1.3'
-cr: CR-IS-CAT-01C
-date: '2026-11-10'
+version: '1.4'
+cr: CR-IS-CAT-01C-P6
+date: '2026-12-23'
 domains:
 - code: ISF-01
   id: isf:domain:identity-and-access
@@ -17,7 +17,7 @@ domains:
   id: isf:domain:transaction-processing
   name: Transaction Processing
   index: domains/transaction-processing/index.yaml
-  function_count: 187
+  function_count: 191
 - code: ISF-04
   id: isf:domain:workflow-and-orchestration
   name: Workflow and Orchestration
@@ -42,7 +42,7 @@ domains:
   id: isf:domain:analytics-and-decision-support
   name: Analytics and Decision Support
   index: domains/analytics-and-decision-support/index.yaml
-  function_count: 3
+  function_count: 5
 - code: ISF-09
   id: isf:domain:security-privacy-and-trust
   name: Security, Privacy and Trust
@@ -79,6 +79,10 @@ domains:
   index: domains/search-and-discovery/index.yaml
   function_count: 3
 change_history:
+- version: '1.4'
+  date: '2026-12-23'
+  cr: CR-IS-CAT-01C-P6
+  note: 'P6 approved loyalty function admission: four F4 functions in ISF-03 and two F4 functions in ISF-08. Total 650 functions across 15 domains.'
 - version: '1.3'
   date: '2026-11-10'
   cr: CR-IS-CAT-01C-P4
