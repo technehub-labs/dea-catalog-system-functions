@@ -89,10 +89,10 @@ No index, entity record, relationship, or version is changed by this proposal do
 
 ## 7. Acceptance criteria
 
-- [ ] Each candidate has an explicit owner disposition.
-- [ ] Domain and decomposition decisions are reviewed against current catalogue doctrine.
+- [x] Each candidate has an explicit owner disposition (owner approval recorded 2026-12-23).
+- [x] Domain and decomposition decisions are approved against current catalogue doctrine; independent domain-review sign-off remains outstanding.
 - [ ] No candidate duplicates an existing function or collapses distinct responsibilities without a documented rationale.
-- [ ] Every admitted record conforms to the current InformationSystemFunction v2 schema and required documentation profile.
+- [ ] Every admitted record conforms to the current InformationSystemFunction v2 schema and required documentation profile (implementation and validation pending).
 - [ ] Domain and root indexes enumerate exactly the admitted records; counts are reproducible.
 - [ ] No unsupported business alignment, executing component, data/event reference, or relationship is asserted.
 - [ ] All catalogue CI and relevant validation suites pass.
@@ -114,13 +114,13 @@ This CR does not:
 
 ## 9. Decision record
 
-Owner disposition is pending. Record the decision here before canonical population work begins.
+Owner disposition approved on 2026-12-23. The catalogue owner approved admission of all six candidates at F4 with the four ISF-03 / two ISF-08 assignments recorded below. This is an owner disposition, not a claim of independent domain-review or assurance sign-off. The source remains the Agentic-Operation Loyalty Management Agent worked example; detailed operational, policy, interface, data-contract, capability/process and implementation evidence remains outstanding.
 
 | Candidate | Owner disposition | Domain decision | Reviewer / evidence |
 |---|---|---|---|
-| Loyalty lifecycle enrolment | Pending | Pending | Pending |
-| Loyalty lifecycle tier progression | Pending | Pending | Pending |
-| Loyalty tier grace period | Pending | Pending | Pending |
-| Loyalty tier fast-track | Pending | Pending | Pending |
-| Loyalty analytics churn scoring | Pending | Pending | Pending |
-| Loyalty campaign win-back offer selection | Pending | Pending | Pending |
+| Loyalty lifecycle enrolment | **Admit** | ISF-03 Transaction Processing; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
+| Loyalty lifecycle tier progression | **Admit** | ISF-03 Transaction Processing; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
+| Loyalty tier grace period | **Admit** | ISF-03 Transaction Processing; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
+| Loyalty tier fast-track | **Admit** | ISF-03 Transaction Processing; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
+| Loyalty analytics churn scoring | **Admit** | ISF-08 Analytics and Decision Support; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
+| Loyalty campaign win-back offer selection | **Admit** | ISF-08 Analytics and Decision Support; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
