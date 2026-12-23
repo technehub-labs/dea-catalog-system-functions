@@ -1,6 +1,6 @@
 domain: isf:domain:transaction-processing
 code: ISF-03
-cr: CR-IS-CAT-01C
+cr: CR-IS-CAT-01C-P6
 version: '1.0'
 functions:
 - id: dea:information-system-function-loyalty-lifecycle-enrolment
@@ -963,6 +963,10 @@ functions:
   children: []
 
 change_history:
+- version: '1.2'
+  date: '2026-12-23'
+  cr: CR-IS-CAT-01C-P6
+  note: 'Four approved F4 loyalty functions admitted. Total 191 functions in ISF-03.'
 - version: '1.0'
   date: '2026-10-18'
   cr: CR-IS-CAT-01C
@@ -970,4 +974,4 @@ change_history:
 - version: '1.2'
   date: '2026-11-10'
   cr: CR-IS-CAT-01C-P4
-  note: 'P4 vendor-neutral corroborated population. 183 F4 records added in P4; four approved P6 F4 records added. Total 191 records.'
+  note: 'P4 vendor-neutral corroborated population. 183 F4 records added. Total 187 records.'
