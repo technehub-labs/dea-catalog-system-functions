@@ -3,6 +3,26 @@ code: ISF-03
 cr: CR-IS-CAT-01C
 version: '1.0'
 functions:
+- id: dea:information-system-function-loyalty-lifecycle-enrolment
+  decomposition_level: F4
+  lifecycle_status: planned
+  parent: null
+  children: []
+- id: dea:information-system-function-loyalty-lifecycle-tier-progression
+  decomposition_level: F4
+  lifecycle_status: planned
+  parent: null
+  children: []
+- id: dea:information-system-function-loyalty-tier-grace-period
+  decomposition_level: F4
+  lifecycle_status: planned
+  parent: null
+  children: []
+- id: dea:information-system-function-loyalty-tier-fast-track
+  decomposition_level: F4
+  lifecycle_status: planned
+  parent: null
+  children: []
 - id: dea:information-system-function-transaction-processing
   decomposition_level: F2
   lifecycle_status: planned
@@ -947,7 +967,7 @@ change_history:
   date: '2026-10-18'
   cr: CR-IS-CAT-01C
   note: Initial P1 population. 4 functions in the Transaction Processing domain.
-- version: '1.1'
+- version: '1.2'
   date: '2026-11-10'
   cr: CR-IS-CAT-01C-P4
-  note: 'P4 vendor-neutral corroborated population. 183 F4 records added. Total 187 records.'
+  note: 'P4 vendor-neutral corroborated population. 183 F4 records added in P4; four approved P6 F4 records added. Total 191 records.'
