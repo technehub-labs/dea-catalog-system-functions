@@ -1,6 +1,6 @@
 domain: isf:domain:analytics-and-decision-support
 code: ISF-08
-cr: CR-IS-CAT-01C-P2
+cr: CR-IS-CAT-01C-P6
 version: '1.1'
 functions:
 - id: dea:information-system-function-loyalty-analytics-churn-scoring
@@ -31,7 +31,11 @@ functions:
   parent: dea:information-system-function-analytics-and-decision-support
   children: []
 change_history:
+- version: '1.1'
+  date: '2026-12-23'
+  cr: CR-IS-CAT-01C-P6
+  note: 'Two approved F4 loyalty functions admitted. Total 5 functions in ISF-08.'
 - version: '1.0'
   date: '2026-10-19'
   cr: CR-IS-CAT-01C-P2
-  note: P2 population. 3 functions in P2; two approved P6 F4 records added. Total 5 functions.
+  note: P2 population. 3 functions in ISF-08.
