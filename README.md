@@ -162,12 +162,12 @@ Each function is assigned one primary functional domain. The 15 domains establis
 |---|---|---:|
 | ISF-01 | Identity and Access | 30 |
 | ISF-02 | Information and Data Management | 82 |
-| ISF-03 | Transaction Processing | 187 |
+| ISF-03 | Transaction Processing | 191 |
 | ISF-04 | Workflow and Orchestration | 175 |
 | ISF-05 | Integration and Interoperability | 47 |
 | ISF-06 | Communication and Collaboration | 13 |
 | ISF-07 | Content and Knowledge Management | 3 |
-| ISF-08 | Analytics and Decision Support | 3 |
+| ISF-08 | Analytics and Decision Support | 5 |
 | ISF-09 | Security, Privacy and Trust | 3 |
 | ISF-10 | Monitoring and Observability | 15 |
 | ISF-11 | Configuration and Administration | 19 |
@@ -175,7 +175,7 @@ Each function is assigned one primary functional domain. The 15 domains establis
 | ISF-13 | AI and Intelligent Processing | 3 |
 | ISF-14 | Experience and Interaction | 21 |
 | ISF-15 | Search and Discovery | 3 |
-| **Total** | **15 domains** | **644** |
+| **Total** | **15 domains** | **650** |
 
 Counts are the function counts in the versioned catalogue index. They describe catalogue population, not implementation coverage or maturity.
 
@@ -218,11 +218,11 @@ See [Decomposition and Documentation Guide](./docs/decomposition-guide.md).
 
 ## 5. Catalogue population and current state
 
-At the main-branch baseline verified on **2026-12-06**, the catalogue contains:
+At the main-branch baseline verified on **2026-12-23** (catalogue index version `1.4`), the catalogue contains:
 
 | Inventory | Current count | Interpretation |
 |---|---:|---|
-| Canonical function records | **644** | Function records across all 15 functional domains |
+| Canonical function records | **650** | Function records across all 15 functional domains |
 | Functional domains | **15** | All defined top-level domains are represented |
 | Governed relationship records | **1,284** | Typed relationship instances in the central registry |
 
@@ -230,15 +230,15 @@ The relationship registry includes function-to-capability and function-to-proces
 
 ### Documentation adoption status
 
-The catalogue's entity directories contain a `function.yaml` and a human-readable `README.md` for each of the 644 function records. The README conformance baseline distinguishes two documentation profiles:
+The catalogue's entity directories contain a `function.yaml` and a human-readable `README.md` for each of the 650 function records. The README conformance baseline distinguishes two documentation profiles:
 
 | Profile | Count | Meaning |
 |---|---:|---|
-| CR-IS-CAT-01E enriched profile | 3 | Enriched 22-section documentation pilot |
+| CR-IS-CAT-01E enriched profile | 9 | Enriched 22-section documentation profile (three original pilots plus six P6 admissions) |
 | CR-IS-CAT-01B legacy-compatible profile | 641 | Existing 19-section documentation retained under transitional conformance |
-| **Total** | **644** | Zero conformance errors at the recorded baseline |
+| **Total** | **650** | Zero conformance errors at the 2026-12-23 validation baseline |
 
-The three pilot entities are Transaction Execution, API Request Handling and Inference Execution. Their enriched documentation demonstrates the current presentation model and the supporting evidence, requirements, architecture, examples and governance scaffold.
+The three original pilot entities are Transaction Execution, API Request Handling and Inference Execution. The six P6 loyalty admissions also use the enriched 22-section profile. Together, the nine enriched records demonstrate the current presentation model and its supporting evidence, requirements, architecture, examples and governance scaffold.
 
 The pilot evaluation recorded successful implementation and structural validation, but formal closure remains conditional on independent review and disposition of three semantic reconciliation questions. The domain-owner review has been nominated; the separate independent assurance reviewer remains unassigned. Catalogue-wide migration is not authorised merely by the existence of the proposal: [CR-IS-CAT-01H](./change-requests/CR-IS-CAT-01H-progressive-documentation-adoption.md) defines an activation gate and bounded-cohort approach.
 
