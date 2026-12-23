@@ -7,7 +7,7 @@
 - Lifecycle: planned
 - Functional domain: ISF-08 Analytics and Decision Support (`isf:domain:analytics-and-decision-support`)
 - Category: ISF-08 Analytics and Decision Support (the current taxonomy has no separate category value for this record)
-- Decomposition level: F4
+- Decomposition Level: F4
 - Parent function: None declared; this is an F4 leaf.
 
 ## 2. Executive Introduction
