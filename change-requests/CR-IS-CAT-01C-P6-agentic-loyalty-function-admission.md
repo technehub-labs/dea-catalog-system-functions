@@ -1,16 +1,16 @@
 # CR-IS-CAT-01C-P6 — Agentic loyalty function admission and reference resolution
 
-- **Status:** Proposed
+- **Status:** Approved; catalogue implementation complete; consumer adoption pending
 - **Change type:** Controlled catalogue population extension
 - **Parent programme:** CR-IS-CAT-01C population
 - **Related consumer evidence:** [Agentic-Operation Spec-444 adoption PR #9](https://github.com/Agentic-Operation/agent-bootstrap-management/pull/9)
 - **Source review:** [Issue #27 — six unresolved Agentic-Operation System Function references](https://github.com/technehub-labs/dea-catalog-system-functions/issues/27)
 - **Source snapshot reviewed:** `0bf44e27587a969481f7fdd2259c8f3b26d4a998` (catalogue version `1.3`)
-- **Decision requested:** Approve, revise, or reject the six candidate function admissions and their proposed classification before canonical records are created.
+- **Decision:** Catalogue-owner approval recorded 2026-12-23; six canonical records admitted in catalogue index version `1.4`.
 
 ## 1. Purpose
 
-This change request evaluates six unresolved Information System Function identifiers used by the Agentic-Operation Loyalty Management Agent worked example. The consumer audit has established that the identifiers are not present in the owner-declared catalogue index. This CR proposes a controlled admission decision; it does not treat consumer references as evidence of catalogue identity or authority.
+This change request records the controlled admission of six Information System Function identifiers used by the Agentic-Operation Loyalty Management Agent worked example. The consumer audit established that the identifiers were absent from the owner-declared catalogue index. The catalogue owner approved all six admissions on 2026-12-23; the records are now declared in catalogue index version `1.4`. Consumer references were treated as evidence of demand for review, not as authority to create catalogue identity.
 
 The change preserves the catalogue's root-index declaration boundary. No consumer-side directory scan, alias invention, silent identifier substitution, or lifecycle promotion is proposed.
 
@@ -74,28 +74,26 @@ The consumer's use of these functions remains design-time/planning use while the
 
 ## 6. Implementation sequence
 
-Implementation is intentionally gated:
+Implementation was executed in controlled stages:
 
-1. Obtain owner and domain-reviewer disposition for all six candidates.
-2. Resolve overlap and granularity questions before creating canonical identifiers.
-3. Create only the approved `function.yaml` records and adjacent documentation, conforming to the current v2 schema and documentation profile.
-4. Update only the affected domain indexes and the root catalogue index; recalculate counts and catalogue version according to the repository's release convention.
-5. Add or update relationships only where their semantic contracts and target records are authorised and evidence is available.
-6. Run entity, index, taxonomy, relationship, documentation, and full catalogue validation.
-7. Publish the accepted immutable snapshot and its exact root-index commit for consumers.
-8. Update the Agentic-Operation consumer examples and pin manifest to the approved IDs and snapshot. Only then convert the consumer reference audit from report-only to blocking.
+1. Record the catalogue-owner disposition for all six candidates (completed 2026-12-23).
+2. Create the six approved `function.yaml` records and adjacent 22-section READMEs (PR #29).
+3. Update the affected ISF-03 and ISF-08 domain indexes and root catalogue index to version `1.4`, with 650 total functions (PR #29).
+4. Correct the six README decomposition labels to match the case-sensitive conformance validator (PR #30).
+5. Run entity, index, taxonomy, allocation, cross-catalogue reference, documentation-scaffold and full catalogue validation on the resulting `main` commit (all six workflows passed).
+6. Publish/identify the immutable source snapshot and update the Spec-444 consumer pin to its exact root-index commit (consumer adoption step pending).
+7. Re-run the consumer audit against the new pin, retain the report, and coordinate Spec-443/444/445 adoption before changing the audit from report-only to blocking.
 
-No index, entity record, relationship, or version is changed by this proposal document alone.
 
 ## 7. Acceptance criteria
 
 - [x] Each candidate has an explicit owner disposition (owner approval recorded 2026-12-23).
 - [x] Domain and decomposition decisions are approved against current catalogue doctrine; independent domain-review sign-off remains outstanding.
 - [ ] No candidate duplicates an existing function or collapses distinct responsibilities without a documented rationale.
-- [ ] Every admitted record conforms to the current InformationSystemFunction v2 schema and required documentation profile (implementation and validation pending).
-- [ ] Domain and root indexes enumerate exactly the admitted records; counts are reproducible.
-- [ ] No unsupported business alignment, executing component, data/event reference, or relationship is asserted.
-- [ ] All catalogue CI and relevant validation suites pass.
+- [x] Every admitted record conforms to the current InformationSystemFunction v2 schema and required documentation profile (entity and catalogue validation passed on the final main commit).
+- [x] Domain and root indexes enumerate the admitted records; root index version `1.4` declares 650 functions across 15 domains, and catalogue validation passed.
+- [x] No unsupported business alignment, executing component, data/event reference, or relationship was added for the six P6 records.
+- [x] All six catalogue workflows passed on main commit `bdd504363a768e688c8deb17ddcf3814bba0a7cd` (2026-12-23).
 - [ ] The published immutable snapshot is independently audited by the Spec-444 consumer.
 - [ ] The six references either resolve through the declared root-index surface or are removed/replaced through an approved semantic disposition.
 - [ ] Consumer audit becomes blocking only after the coordinated Spec-443/444/445 examples and pin pairs are aligned.
@@ -124,3 +122,13 @@ Owner disposition approved on 2026-12-23. The catalogue owner approved admission
 | Loyalty tier fast-track | **Admit** | ISF-03 Transaction Processing; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
 | Loyalty analytics churn scoring | **Admit** | ISF-08 Analytics and Decision Support; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
 | Loyalty campaign win-back offer selection | **Admit** | ISF-08 Analytics and Decision Support; F4; planned | Owner approval 2026-12-23; consumer worked example only; independent domain review outstanding |
+
+
+## 10. Implementation and validation record
+
+- **PR #29 — admission:** https://github.com/technehub-labs/dea-catalog-system-functions/pull/29 (merged; implementation commit `0d14a73c20febac065d886fa6004c85932b8c127`).
+- **PR #30 — README conformance correction:** https://github.com/technehub-labs/dea-catalog-system-functions/pull/30 (merged; final main commit `bdd504363a768e688c8deb17ddcf3814bba0a7cd`).
+- **Catalogue index:** `entities/v1-alpha/index.yaml`, version `1.4`, 650 functions across 15 domains.
+- **Affected domain counts:** ISF-03 = 191; ISF-08 = 5.
+- **Validation:** entity, taxonomy, allocation, cross-catalogue reference, documentation scaffold and catalogue workflows all passed on the final main commit.
+- **Outstanding governance:** independent domain-review sign-off has not been represented as complete. The semantic non-duplication criterion remains open pending a dedicated comparative review. Consumer pin refresh, independent consumer audit and coordinated Spec-443/444/445 alignment remain pending.
