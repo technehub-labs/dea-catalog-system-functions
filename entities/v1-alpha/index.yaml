@@ -1,7 +1,7 @@
 catalog: dea-catalog-information-system-functions
 version: '1.4'
-cr: CR-IS-CAT-01C
-date: '2026-11-10'
+cr: CR-IS-CAT-01C-P6
+date: '2026-12-23'
 domains:
 - code: ISF-01
   id: isf:domain:identity-and-access
