@@ -1,0 +1,81 @@
+name: validate-cross-catalog-references
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cr-024:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out System Functions consumer
+        uses: actions/checkout@v4
+
+      - name: Check out pinned CR-024 validator toolchain
+        uses: actions/checkout@v4
+        with:
+          repository: technehub-labs/dea-governance
+          ref: 0a37da46d796e8c332e82f6eaf18267d6954ab44
+          path: .governance
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install validator dependency
+        run: python -m pip install pyyaml
+
+      - name: Validate consumer-owned pin manifest
+        run: |
+          python .governance/registers/validate_catalog_reference_pins.py \
+            --pins governance/cr-024/catalog-reference-pins.yaml \
+            --portfolio .governance/registers/catalog-portfolio.yaml \
+            --adoption .governance/registers/catalog-reference-adoption.yaml \
+            --report governance/cr-024/preflight-report.json
+
+      - name: Prepare exact ISS snapshots
+        run: |
+          python .governance/registers/prepare_catalog_snapshots.py \
+            --pins governance/cr-024/catalog-reference-pins.yaml
+
+      - name: Run CR-024 consumer validator
+        run: |
+          python .governance/registers/check_cross_catalog_refs.py \
+            --portfolio .governance/registers/catalog-portfolio.yaml \
+            --pins governance/cr-024/catalog-reference-pins.yaml \
+            --consumer-root . \
+            --report governance/cr-024/consumer-report.json
+
+      - name: Enforce consumer validation result
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          preflight = json.loads(Path("governance/cr-024/preflight-report.json").read_text())
+          report = json.loads(Path("governance/cr-024/consumer-report.json").read_text())
+          print(json.dumps({
+              "preflight": preflight,
+              "consumer_summary": report["summary"],
+          }, indent=2, sort_keys=True))
+          if not preflight.get("valid"):
+              raise SystemExit("CR-024 pin preflight failed")
+          if report["summary"]["errors"]:
+              raise SystemExit("CR-024 consumer validation reported errors")
+          PY
+
+      - name: Publish CR-024 validation reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: system-functions-iss-xref-validation
+          path: |
+            governance/cr-024/preflight-report.json
+            governance/cr-024/consumer-report.json
+          if-no-files-found: warn
