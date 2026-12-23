@@ -1,0 +1,28 @@
+id: dea:information-system-function-loyalty-lifecycle-enrolment
+type: InformationSystemFunction
+name: "Loyalty Programme Enrolment"
+description: |
+  Establishes a customer's membership in a defined loyalty programme by evaluating programme-specific enrolment eligibility and recording the programme-membership enrolment outcome. It does not perform general identity registration, customer master creation, campaign enrolment unrelated to loyalty membership, or ongoing tier qualification.
+version: "1.0.0"
+lifecycle_status: planned
+functional_domain: isf:domain:transaction-processing
+category: isf:domain:transaction-processing
+decomposition_level: F4
+governance:
+  functional_owner: "Catalogue owner (disposition recorded in CR-IS-CAT-01C-P6)"
+  steward: "Not yet assigned"
+  approval_status: approved
+  source_and_evidence: |
+    Admission and semantic definition are based on the Agentic-Operation Loyalty Management Agent worked example and the owner disposition recorded in CR-IS-CAT-01C-P6 (2026-12-23). This source supports the bounded functional intent only. It does not establish implementation, operational use, detailed policy rules, authoritative data contracts, interfaces, measures, business alignment, or executing components. Independent domain review remains outstanding.
+  review_date: "2026-12-23"
+references:
+  - technehub-labs/dea-catalog-system-functions/change-requests/CR-IS-CAT-01C-P6-agentic-loyalty-function-admission.md
+metadata:
+  created_by: "Catalogue owner disposition"
+  created_date: "2026-12-23"
+  last_modified: "2026-12-23"
+  cr: CR-IS-CAT-01C-P6
+  notes: |
+    Approved F4 admission. No parent, child, business alignment, executing component,
+    input/output contract, interface, event, metric, or relationship is asserted
+    without additional evidence.
