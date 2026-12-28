@@ -24,7 +24,7 @@ The function provides the responsibility stated in its canonical definition. Pro
 
 **Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent semantic and domain review was completed by reviewer eaojnr on 2026-12-28 (Issue #32, comment 8144290255). The review consolidated the accelerated challenge path into this function; G-12 evidence breadth remains limited to one consumer worked example.
 
-**Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6. 2026-12-28 — definition and scope revised to include standard and accelerated qualification paths following independent review. 2026-12-28 — definition revised to include standard and accelerated qualification paths following independent semantic review.
+**Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6. 2026-12-28 — definition and scope revised to include standard and accelerated qualification paths following independent semantic review. 2026-12-28 — definition and scope revised to include standard and accelerated qualification paths following independent semantic review.
 
 ## 5. Functional Definition
 
