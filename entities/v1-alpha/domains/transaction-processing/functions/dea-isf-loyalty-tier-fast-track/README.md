@@ -25,7 +25,7 @@ No separate functional responsibility is admitted under this identifier. The acc
 
 **Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent reviewer eaojnr recorded the consolidation disposition on 2026-12-28 (Issue #32, comment 8144290255).
 
-**Change history:** 2026-12-23 — initial candidate admission under CR-IS-CAT-01C-P6. 2026-12-28 — rejected as a separate function and retired; successor is the tier-progression function.
+**Change history:** 2026-12-23 — initial candidate admission under CR-IS-CAT-01C-P6. 2026-12-28 — rejected as a separate function and retired; successor is the tier-progression function. 2026-12-28 — rejected as a separate function and retired; successor is the tier-progression function.
 
 ## 5. Functional Definition
 
