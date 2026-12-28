@@ -86,7 +86,7 @@ change_history:
 - version: '1.4'
   date: '2026-12-23'
   cr: CR-IS-CAT-01C-P6
-  note: 'P6 independent semantic review: three surviving F4/planned functions in ISF-03 and two in ISF-08; fast-track retained as a retired canonical tombstone. Total 650 indexed identifiers across 15 domains.'
+  note: 'P6 approved loyalty function admission: four F4 functions in ISF-03 and two F4 functions in ISF-08. Total 650 functions across 15 domains.'
 - version: '1.3'
   date: '2026-11-10'
   cr: CR-IS-CAT-01C-P4
