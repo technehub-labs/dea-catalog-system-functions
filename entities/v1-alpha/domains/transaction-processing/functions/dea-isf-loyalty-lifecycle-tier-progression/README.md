@@ -102,6 +102,6 @@ Acceptance criteria cannot be made executable until the business rules, authorit
 
 **Evidence basis:** Agentic-Operation Loyalty Management Agent worked example; admission decision recorded in CR-IS-CAT-01C-P6 on 2026-12-23.
 
-**Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent domain review remains outstanding.
+**Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent semantic and domain review was completed by reviewer eaojnr on 2026-12-28 (Issue #32, comment 8144290255). The review consolidated the accelerated challenge path into this function; G-12 evidence breadth remains limited to one consumer worked example.
 
 **Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6.
