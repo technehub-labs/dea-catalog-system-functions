@@ -24,7 +24,7 @@ The function provides the responsibility stated in its canonical definition. Pro
 
 **Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent semantic and domain review was completed by reviewer eaojnr on 2026-12-28 (Issue #32, comment 8144290255). The review consolidated the accelerated challenge path into this function; G-12 evidence breadth remains limited to one consumer worked example.
 
-**Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6. 2026-12-28 — definition revised to include standard and accelerated qualification paths following independent semantic review.
+**Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6. 2026-12-28 — definition and scope revised to include standard and accelerated qualification paths following independent review. 2026-12-28 — definition revised to include standard and accelerated qualification paths following independent semantic review.
 
 ## 5. Functional Definition
 
@@ -38,7 +38,7 @@ Evaluates whether a loyalty programme member satisfies the programme's standard 
 
 ## 7. Functional Scope and Boundaries
 
-**In scope:** Evaluates whether a loyalty programme member satisfies the programme's defined criteria for progression to a higher membership tier and records the resulting tier-progression decision. It does not define programme policy, manage qualification-period exceptions, or coordinate a multi-step campaign workflow.
+**In scope:** Evaluates standard tier-qualification criteria or a configured accelerated qualification challenge for a loyalty programme member and records the resulting tier-qualification outcome. The paths share one outcome type; the function does not define programme policy or administer qualification-period extensions.
 
 **Out of scope:** programme policy definition; qualification-period extensions (handled by the separate grace-period function); campaign orchestration or dispatch; offer composition or execution; model-serving infrastructure; any unsubstantiated adjacent responsibility.
 
