@@ -94,9 +94,9 @@ Implementation was executed in controlled stages:
 - [x] Domain and root indexes enumerate all canonical identities, including the retired fast-track tombstone; root index version `1.5` declares 650 indexed identifiers across 15 domains.
 - [x] No unsupported business alignment, executing component, data/event reference, or relationship was added for the six P6 records.
 - [x] All six catalogue workflows passed on main commit `bdd504363a768e688c8deb17ddcf3814bba0a7cd` (2026-12-23).
-- [ ] The published immutable snapshot is independently audited by the Spec-444 consumer.
-- [ ] The six references either resolve through the declared root-index surface or are removed/replaced through an approved semantic disposition.
-- [ ] Consumer audit becomes blocking only after the coordinated Spec-443/444/445 examples and pin pairs are aligned.
+- [ ] The published immutable snapshot is independently audited by the Spec-444 consumer (completed for v1.4; the post-consolidation v1.5 snapshot audit remains pending).
+- [ ] The consumer references are reconciled to the five surviving P6 functions; the retired fast-track ID is not used as a live skill reference (pending coordinated consumer PRs).
+- [ ] Consumer audit remains blocking; the coordinated Spec-443/444/445 examples and pin pairs must be updated to the v1.5 immutable snapshot.
 
 ## 8. Non-goals
 
@@ -124,16 +124,6 @@ Owner disposition approved on 2026-12-23. The catalogue owner initially approved
 | Loyalty campaign win-back offer selection | **Admit as constrained selection decision** | ISF-08 Analytics and Decision Support; F4; planned | Independent reviewer eaojnr, 2026-12-28; distinct from insight generation, offer composition, repricing and storefront recommendations |
 
 
-## 10. Implementation and validation record
-
-- **PR #29 — admission:** https://github.com/technehub-labs/dea-catalog-system-functions/pull/29 (merged; implementation commit `0d14a73c20febac065d886fa6004c85932b8c127`).
-- **PR #30 — README conformance correction:** https://github.com/technehub-labs/dea-catalog-system-functions/pull/30 (merged; final main commit `bdd504363a768e688c8deb17ddcf3814bba0a7cd`).
-- **Catalogue index:** `entities/v1-alpha/index.yaml`, version `1.4`, 650 functions across 15 domains.
-- **Affected domain counts:** ISF-03 = 191; ISF-08 = 5.
-- **Validation:** entity, taxonomy, allocation, cross-catalogue reference, documentation scaffold and catalogue workflows all passed on the final main commit.
-- **Outstanding governance:** independent domain-review sign-off has not been represented as complete. The semantic non-duplication criterion remains open pending a dedicated comparative review. Consumer pin refresh, independent consumer audit and coordinated Spec-443/444/445 alignment remain pending.
-
-
 ## 9.1 Independent semantic non-duplication disposition (2026-12-28)
 
 Reviewer: **eaojnr**, independent of the 2026-12-23 catalogue-owner admission decision. Source record: [Issue #32, comment 8144290255](https://github.com/technehub-labs/dea-catalog-system-functions/issues/32#issuecomment-8144290255). The reviewer also corroborated the canonical comparison package in [comment 8144125399](https://github.com/technehub-labs/dea-catalog-system-functions/issues/32#issuecomment-8144125399).
@@ -154,3 +144,12 @@ Reviewer: **eaojnr**, independent of the 2026-12-23 catalogue-owner admission de
 - The fast-track canonical identifier remains in the declared catalogue population as **F4 / `retired`**, with governance disposition **rejected as a separate function** and successor `dea:information-system-function-loyalty-lifecycle-tier-progression`.
 - No implementation, deployment, runtime, production-use, policy, data-contract, business-alignment or component-realisation claim follows from this semantic review.
 - G-12 evidence breadth remains limited: the P6 source is one consumer worked example. Corroboration or an explicit doctrine exception remains required before any surviving function is promoted beyond `planned`.
+## 10. Implementation and validation record
+
+- **PR #29 — admission:** https://github.com/technehub-labs/dea-catalog-system-functions/pull/29 (merged; implementation commit `0d14a73c20febac065d886fa6004c85932b8c127`).
+- **PR #30 — README conformance correction:** https://github.com/technehub-labs/dea-catalog-system-functions/pull/30 (merged; final main commit `bdd504363a768e688c8deb17ddcf3814bba0a7cd`).
+- **Catalogue index:** `entities/v1-alpha/index.yaml`, version `1.5`, 650 indexed identifiers across 15 domains.
+- **Affected domain counts:** ISF-03 = 191; ISF-08 = 5.
+- **Validation:** entity, taxonomy, allocation, cross-catalogue reference, documentation scaffold and catalogue workflows all passed on the final main commit.
+- **Outstanding governance:** independent semantic and domain-review dispositions are recorded. Controlled consumer migration to the five surviving P6 functions, immutable catalogue pin refresh, and Spec-443/444/445 triad realignment remain pending. The retired fast-track tombstone remains indexed so the declared population reconciles.
+
