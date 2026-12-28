@@ -3,7 +3,7 @@
 ## 1. Identity and Classification
 
 - Canonical ID: `dea:information-system-function-loyalty-lifecycle-tier-progression`
-- Version: 1.0.0
+- Version: 1.1.0
 - Lifecycle: planned
 - Functional domain: ISF-03 Transaction Processing (`isf:domain:transaction-processing`)
 - Category: ISF-03 Transaction Processing (the current taxonomy has no separate category value for this record)
@@ -22,13 +22,13 @@ The function provides the responsibility stated in its canonical definition. Pro
 
 **Evidence basis:** Agentic-Operation Loyalty Management Agent worked example; admission decision recorded in CR-IS-CAT-01C-P6 on 2026-12-23.
 
-**Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent domain review remains outstanding.
+**Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent semantic and domain review was completed by reviewer eaojnr on 2026-12-28 (Issue #32, comment 8144290255). The review consolidated the accelerated challenge path into this function; G-12 evidence breadth remains limited to one consumer worked example.
 
-**Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6.
+**Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6. 2026-12-28 — definition revised to include standard and accelerated qualification paths following independent semantic review.
 
 ## 5. Functional Definition
 
-Evaluates whether a loyalty programme member satisfies the programme's defined criteria for progression to a higher membership tier and records the resulting tier-progression decision. It does not define programme policy, manage qualification-period exceptions, or coordinate a multi-step campaign workflow.
+Evaluates whether a loyalty programme member satisfies the programme's standard tier-qualification criteria or a configured accelerated qualification challenge, and records the resulting tier-qualification outcome. Standard and accelerated paths are variants of the same qualification responsibility; the function does not define programme policy, administer qualification-period extensions, or coordinate a multi-step campaign workflow.
 
 ## 6. Functional Responsibilities
 
@@ -40,7 +40,7 @@ Evaluates whether a loyalty programme member satisfies the programme's defined c
 
 **In scope:** Evaluates whether a loyalty programme member satisfies the programme's defined criteria for progression to a higher membership tier and records the resulting tier-progression decision. It does not define programme policy, manage qualification-period exceptions, or coordinate a multi-step campaign workflow.
 
-**Out of scope:** general identity registration; generic customer master management; campaign orchestration or dispatch; offer composition or execution; model-serving infrastructure; any unsubstantiated adjacent responsibility.
+**Out of scope:** programme policy definition; qualification-period extensions (handled by the separate grace-period function); campaign orchestration or dispatch; offer composition or execution; model-serving infrastructure; any unsubstantiated adjacent responsibility.
 
 ## 8. Behavioural Specification
 
