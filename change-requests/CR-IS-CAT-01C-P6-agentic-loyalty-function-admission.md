@@ -114,7 +114,7 @@ This CR does not:
 
 Owner disposition approved on 2026-12-23. The catalogue owner initially approved all six candidates at F4. Independent semantic and domain review was subsequently recorded by eaojnr on 2026-12-28 in Issue #32 comment 8144290255. The reviewer confirmed five surviving functions and consolidated fast-track into tier progression. The source remains the Agentic-Operation Loyalty Management Agent worked example; detailed operational, policy, interface, data-contract, capability/process and implementation evidence remains outstanding.
 
-| Candidate | Owner disposition | Domain decision | Reviewer / evidence |
+| Candidate | Final disposition | Domain decision | Reviewer / evidence |
 |---|---|---|---|
 | Loyalty lifecycle enrolment | **Admit** | ISF-03 Transaction Processing; F4; planned | Independent reviewer eaojnr, 2026-12-28; distinct from identity, organisation membership and employee-benefit enrolment |
 | Loyalty lifecycle tier progression | **Admit; revised to include standard and accelerated qualification paths** | ISF-03 Transaction Processing; F4; planned | Independent reviewer eaojnr, 2026-12-28; same qualification outcome type across rule paths |
