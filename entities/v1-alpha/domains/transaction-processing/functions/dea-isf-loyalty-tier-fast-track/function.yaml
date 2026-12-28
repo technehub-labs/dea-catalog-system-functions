@@ -2,19 +2,16 @@ id: dea:information-system-function-loyalty-tier-fast-track
 type: InformationSystemFunction
 name: "Loyalty Tier Fast-Track Qualification"
 description: |
-  Evaluates whether a loyalty programme member satisfies an explicitly configured accelerated qualification challenge and records the resulting qualification outcome. It does not define the programme's general tier-progression rules or administer grace-period extensions.
+  This identifier is retained as a retired tombstone for a previously admitted candidate.
+  Independent semantic review determined that the accelerated qualification path is a
+  rule-source variant of the tier-qualification responsibility represented by
+  dea:information-system-function-loyalty-lifecycle-tier-progression, not a separate
+  function with a distinct outcome. Consumers must reference the progression successor.
 version: "1.0.1"
 lifecycle_status: retired
 functional_domain: isf:domain:transaction-processing
 category: isf:domain:transaction-processing
 decomposition_level: F4
-governance:
-  functional_owner: "Catalogue owner (disposition recorded in CR-IS-CAT-01C-P6)"
-  steward: "Not yet assigned"
-  approval_status: rejected
-  source_and_evidence: |
-    The independent semantic review by eaojnr (2026-12-28; Issue #32 comment 8144290255) determined that accelerated qualification is a rule-path variant of the same tier-qualification responsibility as dea:information-system-function-loyalty-lifecycle-tier-progression, not a distinct function with a separate outcome. This candidate is rejected as a separate function and retired. Its identifier is retained as a tombstone for identity continuity; consumers must reference the progression successor. The source remains one consumer worked example and does not establish implementation or operational use.
-  review_date: "2026-12-28"
 governance:
   functional_owner: "Catalogue owner (original admission under CR-IS-CAT-01C-P6)"
   steward: "Not yet assigned"
@@ -39,6 +36,7 @@ metadata:
   last_modified: "2026-12-28"
   cr: CR-IS-CAT-01C-P6
   notes: |
-    Rejected as a separate function; retired tombstone. Successor: dea:information-system-function-loyalty-lifecycle-tier-progression. No parent, child, business alignment, executing component,
-    input/output contract, interface, event, metric, or relationship is asserted
-    without additional evidence.
+    Rejected as a separate function; retired tombstone. Successor:
+    dea:information-system-function-loyalty-lifecycle-tier-progression.
+    No parent, child, business alignment, executing component, input/output contract,
+    interface, event, metric, or relationship is asserted without additional evidence.
