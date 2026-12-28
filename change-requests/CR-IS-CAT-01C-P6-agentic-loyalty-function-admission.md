@@ -88,7 +88,7 @@ Implementation was executed in controlled stages:
 ## 7. Acceptance criteria
 
 - [x] Each candidate has an explicit owner disposition (owner approval recorded 2026-12-23).
-- [x] Domain and decomposition decisions are approved against current catalogue doctrine; independent domain-review sign-off remains outstanding.
+- [x] Domain and decomposition decisions are confirmed against current catalogue doctrine by independent reviewer eaojnr (2026-12-28); tier progression and fast-track are consolidated.
 - [x] Independent reviewer disposition covers all six candidates and records the tier-progression / fast-track consolidation rationale; exact neighbouring canonical IDs and collision decisions are recorded in §9.1.
 - [x] Every admitted record conforms to the current InformationSystemFunction v2 schema and required documentation profile (entity and catalogue validation passed on the final main commit).
 - [x] Domain and root indexes enumerate all canonical identities, including the retired fast-track tombstone; root index version `1.5` declares 650 indexed identifiers across 15 domains.
