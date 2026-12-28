@@ -963,6 +963,10 @@ functions:
   children: []
 
 change_history:
+- version: '1.1'
+  date: '2026-12-28'
+  cr: CR-IS-CAT-01C-P6
+  note: 'Independent semantic review consolidated loyalty fast-track into tier progression; retained fast-track identifier as retired tombstone. Three surviving P6 functions remain F4/planned in ISF-03.'
 - version: '1.2'
   date: '2026-12-23'
   cr: CR-IS-CAT-01C-P6
@@ -975,9 +979,3 @@ change_history:
   date: '2026-11-10'
   cr: CR-IS-CAT-01C-P4
   note: 'P4 vendor-neutral corroborated population. 183 F4 records added. Total 187 records.'
-
-change_history:
-- version: '1.1'
-  date: '2026-12-28'
-  cr: CR-IS-CAT-01C-P6
-  note: 'Independent semantic review consolidated loyalty fast-track into tier progression; retained fast-track identifier as retired tombstone. Three surviving P6 functions remain F4/planned in ISF-03.'
