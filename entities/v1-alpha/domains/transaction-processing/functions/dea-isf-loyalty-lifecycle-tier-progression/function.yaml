@@ -2,8 +2,8 @@ id: dea:information-system-function-loyalty-lifecycle-tier-progression
 type: InformationSystemFunction
 name: "Loyalty Tier Progression"
 description: |
-  Evaluates whether a loyalty programme member satisfies the programme's defined criteria for progression to a higher membership tier and records the resulting tier-progression decision. It does not define programme policy, manage qualification-period exceptions, or coordinate a multi-step campaign workflow.
-version: "1.0.0"
+  Evaluates whether a loyalty programme member satisfies the programme's standard tier-qualification criteria or a configured accelerated qualification challenge, and records the resulting tier-qualification outcome. Standard and accelerated paths are variants of the same qualification responsibility; the function does not define programme policy, administer qualification-period extensions, or coordinate a multi-step campaign workflow.
+version: "1.1.0"
 lifecycle_status: planned
 functional_domain: isf:domain:transaction-processing
 category: isf:domain:transaction-processing
@@ -13,16 +13,16 @@ governance:
   steward: "Not yet assigned"
   approval_status: approved
   source_and_evidence: |
-    Admission and semantic definition are based on the Agentic-Operation Loyalty Management Agent worked example and the owner disposition recorded in CR-IS-CAT-01C-P6 (2026-12-23). This source supports the bounded functional intent only. It does not establish implementation, operational use, detailed policy rules, authoritative data contracts, interfaces, measures, business alignment, or executing components. Independent domain review remains outstanding.
-  review_date: "2026-12-23"
+    Admission and semantic definition are based on the Agentic-Operation Loyalty Management Agent worked example and the owner disposition recorded in CR-IS-CAT-01C-P6 (2026-12-23). This source supports the bounded functional intent only. It does not establish implementation, operational use, detailed policy rules, authoritative data contracts, interfaces, measures, business alignment, or executing components. Independent semantic and domain review was completed by reviewer eaojnr on 2026-12-28 (Issue #32, comment 8144290255). The review consolidated the accelerated challenge path into this function; G-12 evidence breadth remains limited to one consumer worked example.
+  review_date: "2026-12-28"
 references:
   - technehub-labs/dea-catalog-system-functions/change-requests/CR-IS-CAT-01C-P6-agentic-loyalty-function-admission.md
 metadata:
   created_by: "Catalogue owner disposition"
   created_date: "2026-12-23"
-  last_modified: "2026-12-23"
+  last_modified: "2026-12-28"
   cr: CR-IS-CAT-01C-P6
   notes: |
-    Approved F4 admission. No parent, child, business alignment, executing component,
+    Approved F4 function; includes standard and configured accelerated qualification paths per independent review (2026-12-28). No parent, child, business alignment, executing component,
     input/output contract, interface, event, metric, or relationship is asserted
     without additional evidence.

@@ -1,7 +1,7 @@
 catalog: dea-catalog-information-system-functions
-version: '1.4'
+version: '1.5'
 cr: CR-IS-CAT-01C-P6
-date: '2026-12-23'
+date: '2026-12-28'
 domains:
 - code: ISF-01
   id: isf:domain:identity-and-access
@@ -79,6 +79,10 @@ domains:
   index: domains/search-and-discovery/index.yaml
   function_count: 3
 change_history:
+- version: '1.5'
+  date: '2026-12-28'
+  cr: CR-IS-CAT-01C-P6
+  note: 'Independent review consolidated loyalty fast-track into tier progression; five surviving P6 functions remain F4/planned, with one retired tombstone retained for identity continuity. Total 650 indexed identifiers across 15 domains.'
 - version: '1.4'
   date: '2026-12-23'
   cr: CR-IS-CAT-01C-P6

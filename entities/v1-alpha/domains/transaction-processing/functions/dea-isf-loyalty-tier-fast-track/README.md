@@ -3,8 +3,9 @@
 ## 1. Identity and Classification
 
 - Canonical ID: `dea:information-system-function-loyalty-tier-fast-track`
-- Version: 1.0.0
-- Lifecycle: planned
+- Version: 1.0.1
+- Lifecycle: retired
+- Disposition: rejected as a separate function; consolidated into dea:information-system-function-loyalty-lifecycle-tier-progression
 - Functional domain: ISF-03 Transaction Processing (`isf:domain:transaction-processing`)
 - Category: ISF-03 Transaction Processing (the current taxonomy has no separate category value for this record)
 - Decomposition Level: F4
@@ -12,23 +13,23 @@
 
 ## 2. Executive Introduction
 
-This catalogue record defines a vendor-neutral loyalty-management function. Its admission is based on the bounded functional intent in the Agentic-Operation Loyalty Management Agent worked example; it is not evidence of a deployed system or operational capability.
+This page is retained as a canonical tombstone for an originally admitted candidate. Independent semantic review by eaojnr on 2026-12-28 determined that accelerated qualification is not a separate function; the path is included in the tier-progression function. Consumers must use the tier-progression successor.
 
 ## 3. Business Purpose and Value
 
-The function provides the responsibility stated in its canonical definition. Programme-specific commercial policy, thresholds and implementation decisions are outside this record unless separately evidenced and governed.
+No separate functional responsibility is admitted under this identifier. The accelerated qualification path is part of the successor tier-qualification function.
 
 ## 4. Business Outcomes and Use Context
 
 **Evidence basis:** Agentic-Operation Loyalty Management Agent worked example; admission decision recorded in CR-IS-CAT-01C-P6 on 2026-12-23.
 
-**Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent domain review remains outstanding.
+**Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent reviewer eaojnr recorded the consolidation disposition on 2026-12-28 (Issue #32, comment 8144290255).
 
-**Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6.
+**Change history:** 2026-12-23 — initial candidate admission under CR-IS-CAT-01C-P6. 2026-12-28 — rejected as a separate function and retired; successor is the tier-progression function. 2026-12-28 — rejected as a separate function and retired; successor is the tier-progression function.
 
 ## 5. Functional Definition
 
-Evaluates whether a loyalty programme member satisfies an explicitly configured accelerated qualification challenge and records the resulting qualification outcome. It does not define the programme's general tier-progression rules or administer grace-period extensions.
+No separate function is defined under this identifier. The configured accelerated qualification path is covered by the tier-progression function, which records the common tier-qualification outcome.
 
 ## 6. Functional Responsibilities
 
@@ -38,9 +39,9 @@ Evaluates whether a loyalty programme member satisfies an explicitly configured 
 
 ## 7. Functional Scope and Boundaries
 
-**In scope:** Evaluates whether a loyalty programme member satisfies an explicitly configured accelerated qualification challenge and records the resulting qualification outcome. It does not define the programme's general tier-progression rules or administer grace-period extensions.
+**In scope:** No independent scope remains under this retired identifier; use the successor tier-progression function.
 
-**Out of scope:** general identity registration; generic customer master management; campaign orchestration or dispatch; offer composition or execution; model-serving infrastructure; any unsubstantiated adjacent responsibility.
+**Out of scope:** future consumer references to this retired ID; the successor function is authoritative for standard and accelerated qualification paths.
 
 ## 8. Behavioural Specification
 
@@ -102,6 +103,6 @@ Acceptance criteria cannot be made executable until the business rules, authorit
 
 **Evidence basis:** Agentic-Operation Loyalty Management Agent worked example; admission decision recorded in CR-IS-CAT-01C-P6 on 2026-12-23.
 
-**Limitations:** the source supports functional intent, not implementation, operational use, detailed policy, contracts, interfaces, metrics or architecture relationships. Independent domain review remains outstanding.
+**Disposition:** retired as a separate function following independent semantic review; successor ID is dea:information-system-function-loyalty-lifecycle-tier-progression. No implementation or operational claim is made.
 
 **Change history:** 2026-12-23 — initial F4 admission under CR-IS-CAT-01C-P6.

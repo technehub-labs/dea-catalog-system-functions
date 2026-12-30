@@ -2,27 +2,41 @@ id: dea:information-system-function-loyalty-tier-fast-track
 type: InformationSystemFunction
 name: "Loyalty Tier Fast-Track Qualification"
 description: |
-  Evaluates whether a loyalty programme member satisfies an explicitly configured accelerated qualification challenge and records the resulting qualification outcome. It does not define the programme's general tier-progression rules or administer grace-period extensions.
-version: "1.0.0"
-lifecycle_status: planned
+  This identifier is retained as a retired tombstone for a previously admitted candidate.
+  Independent semantic review determined that the accelerated qualification path is a
+  rule-source variant of the tier-qualification responsibility represented by
+  dea:information-system-function-loyalty-lifecycle-tier-progression, not a separate
+  function with a distinct outcome. Consumers must reference the progression successor.
+version: "1.0.1"
+lifecycle_status: retired
 functional_domain: isf:domain:transaction-processing
 category: isf:domain:transaction-processing
 decomposition_level: F4
 governance:
-  functional_owner: "Catalogue owner (disposition recorded in CR-IS-CAT-01C-P6)"
+  functional_owner: "Catalogue owner (original admission under CR-IS-CAT-01C-P6)"
   steward: "Not yet assigned"
-  approval_status: approved
+  approval_status: rejected
   source_and_evidence: |
-    Admission and semantic definition are based on the Agentic-Operation Loyalty Management Agent worked example and the owner disposition recorded in CR-IS-CAT-01C-P6 (2026-12-23). This source supports the bounded functional intent only. It does not establish implementation, operational use, detailed policy rules, authoritative data contracts, interfaces, measures, business alignment, or executing components. Independent domain review remains outstanding.
-  review_date: "2026-12-23"
+    Independent semantic review by eaojnr on 2026-12-28 determined that this candidate and
+    loyalty tier progression share the same qualification responsibility and outcome type;
+    only the rule source differs. The accelerated path is included in the successor function.
+    See Issue #32 comment 8144290255. The underlying consumer evidence remains a single
+    worked example and does not establish implementation or operational use.
+  review_date: "2026-12-28"
+  change_history:
+    - date: "2026-12-28"
+      disposition: "Rejected as a separate function; retired and consolidated into the progression successor."
+      successor: "dea:information-system-function-loyalty-lifecycle-tier-progression"
 references:
   - technehub-labs/dea-catalog-system-functions/change-requests/CR-IS-CAT-01C-P6-agentic-loyalty-function-admission.md
+  - https://github.com/technehub-labs/dea-catalog-system-functions/issues/32#issuecomment-8144290255
 metadata:
   created_by: "Catalogue owner disposition"
   created_date: "2026-12-23"
-  last_modified: "2026-12-23"
+  last_modified: "2026-12-28"
   cr: CR-IS-CAT-01C-P6
   notes: |
-    Approved F4 admission. No parent, child, business alignment, executing component,
-    input/output contract, interface, event, metric, or relationship is asserted
-    without additional evidence.
+    Rejected as a separate function; retired tombstone. Successor:
+    dea:information-system-function-loyalty-lifecycle-tier-progression.
+    No parent, child, business alignment, executing component, input/output contract,
+    interface, event, metric, or relationship is asserted without additional evidence.
